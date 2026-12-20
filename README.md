@@ -1,6 +1,6 @@
 # Bloom for Omarchy
 
-![Bloom hero](assets/hero-bloom.png)
+![Bloom hero](assets/project-house-creative-hero.webp)
 
 Bloom is a cinematic living-workspace plugin for Omarchy Quattro. It gives
 your desktop five intentional rooms — Forge, Hush, Library, Afterglow, and
